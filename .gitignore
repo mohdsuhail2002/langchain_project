@@ -1,0 +1,6 @@
+# Ignore local secret files and Python cache
+secret_key.py
+.env
+__pycache__/
+*.pyc
+.venv/
